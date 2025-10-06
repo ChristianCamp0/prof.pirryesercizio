@@ -1,0 +1,115 @@
+html, body, h1, h2,
+h3, p, ol, ul, li, a {
+    padding: 0;
+    border: 0;
+    margin: 0;
+}
+
+
+h1 {
+    margin: 10px 0 15px 0;
+    color: #ffffff;
+    text-align: center;
+}
+
+h2 {
+    margin: 10px 0 20px 0;
+    color: purple;
+    margin: 5px 0px 10px 20px;
+}
+
+h3 {
+    margin: 15px 0 15px 0;
+    border-bottom: 1px solid #CCCCCC;
+    color: #CCCCCC;
+}
+
+h4 {
+    margin: 10px 0 20px 0;
+    color: black;
+    margin: 5px 0px 10px 20px;
+}
+ul {
+    padding: 0 0 0 50px;
+}
+
+ul li {
+    margin-bottom: 15px;
+    color:  black
+    ;
+}
+
+
+ol {
+    padding: 0 0 0 50px;
+}
+
+.nav {
+    padding-left: 0;
+    text-align: center;
+    
+}
+
+.nav a {
+    color: #0000af;
+    text-decoration: none;
+}
+
+.nav li {
+    display: inline;
+}
+
+.recipes {
+    list-style-type: none;
+    padding: 0;
+}   
+
+.recipes li {
+    border: 1px solid #b56663;
+    padding-left: 15px;
+    margin-bottom: 4px;
+}
+
+.recipes h3 {
+    border-bottom: 0px;
+}
+
+.recipes a {
+    color: #7facaa;
+    text-decoration: none;
+    margin: 10px 0 15px 0;
+}
+
+.header{
+    padding: 10px 10px 10px 10px;
+    background-color: #7facaa;
+}
+
+.header a {
+    color: black;
+}
+
+.main-content{
+    width: 500px;
+    padding: 20px;
+    border: 1px solid #dddddd;
+    margin: 30px auto 0 auto;
+}
+.nav.contacts h3 {
+  color: #000; 
+  margin: 10;
+  text-align:left;
+  margin: 0px 0px 0px 50px;
+}
+.nav.pep h4{
+    color: #000; 
+  margin: 10;
+  text-align:left;
+  margin: 10px 0px 0px 50px;
+    
+}
+
+ul li {
+  margin-bottom: 12px;
+}
+
